@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Wafer Thin Walls</name>
+  <author>Alexx</author>
+  <packageId>Alex.WaferThinWalls</packageId>
+  <modVersion>0.3.14</modVersion>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>avius.locks</li>
+  </loadAfter>
+  <description>Full-height indoor thin panel walls and sliding doors with minimal placement restrictions for the home and gravship.
+
+Features:
+- Standard panel walls, manual sliding doors and 25 W panel autodoors of any Woody, Metallic, or Stony material, 75 base HP, 5x regular wall heat leakage, no roof support.
+
+- Odyssey support: Gravship panel walls, doors, and autodoors unlocked with Basic Gravtech (1/5 tile thick, metal-only, 105 base HP, mass 1, 2x regular wall heat leakage, hull-inspired cladding).
+- Native room separation, bedroom ownership, sight/light/projectile blocking, movement sound privacy, and fixture support (wall lamps, radiators, etc.) on either face.
+- pawn bedrooms slight privacy debuff
+- Straight-line dragging, same-edge replacement, optional solid-wall face lining, flush floor-overlay compatibility, and mounting collars at full walls.
+- Mod settings for clean-look / classic-rimworld visual finishes
+- 'Locks' compatibility
+
+Supports RimWorld 1.6 and 1.7. Requires Harmony.</description>
+</ModMetaData>

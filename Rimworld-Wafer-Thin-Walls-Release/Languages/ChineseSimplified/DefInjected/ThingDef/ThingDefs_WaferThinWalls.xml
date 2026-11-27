@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WTW_Panel.label>隔板墙</WTW_Panel.label>
+  <WTW_Panel.description>建造在网格线上的全高不透明室内隔板墙，厚度为四分之一格。可在不占用可用地面格子的情况下分隔房间。可安装壁灯和散热器，但无法支撑屋顶。能提供隐私保护，但隔音效果较差且热量流失速度为普通墙壁的五倍。家具可以紧贴摆放，但不能跨越它。</WTW_Panel.description>
+
+  <WTW_PanelDoorLeft.label>隔板自动门（向左滑开）</WTW_PanelDoorLeft.label>
+  <WTW_PanelDoorLeft.description>建造在网格线上的薄型单叶滑动隔板自动门。耗电量仅为 25 W，只有普通自动门的一半。通电时会在殖民者靠近时提前开启，并支持远程切换常开。断电时需由殖民者以四分之一的通电速度手动推开。可在不占用地面的情况下分隔卧室。与隔板墙一样较脆弱、无法支撑屋顶，且关闭时热量流失速度为普通墙壁的五倍。</WTW_PanelDoorLeft.description>
+
+  <WTW_PanelDoorRight.label>隔板自动门（向右滑开）</WTW_PanelDoorRight.label>
+  <WTW_PanelDoorRight.description>建造在网格线上的薄型单叶滑动隔板自动门。耗电量仅为 25 W，只有普通自动门的一半。通电时会在殖民者靠近时提前开启，并支持远程切换常开。断电时需由殖民者以四分之一的通电速度手动推开。可在不占用地面的情况下分隔卧室。与隔板墙一样较脆弱、无法支撑屋顶，且关闭时热量流失速度为普通墙壁的五倍。</WTW_PanelDoorRight.description>
+
+  <WTW_ManualPanelDoorLeft.label>隔板门（向左滑开）</WTW_ManualPanelDoorLeft.label>
+  <WTW_ManualPanelDoorLeft.description>建造在网格线上的简易单叶滑动隔板门。殖民者经过时需停下推开。若要切换常开状态，需指派殖民者通过常规开关任务操作锁扣。素面门叶与小型锁扣比隔板自动门更简洁。可在不占用地面格子的情况下分隔卧室，无法支撑屋顶，热量流失与隔板墙相同。</WTW_ManualPanelDoorLeft.description>
+
+  <WTW_ManualPanelDoorRight.label>隔板门（向右滑开）</WTW_ManualPanelDoorRight.label>
+  <WTW_ManualPanelDoorRight.description>建造在网格线上的简易单叶滑动隔板门。殖民者经过时需停下推开。若要切换常开状态，需指派殖民者通过常规开关任务操作锁扣。素面门叶与小型锁扣比隔板自动门更简洁。可在不占用地面格子的情况下分隔卧室，无法支撑屋顶，热量流失与隔板墙相同。</WTW_ManualPanelDoorRight.description>
+</LanguageData>

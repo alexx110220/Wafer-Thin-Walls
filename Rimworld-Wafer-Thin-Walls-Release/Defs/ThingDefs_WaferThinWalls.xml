@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="WTW_PanelBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>WaferThinWalls.Building_Panel</thingClass>
+    <category>Building</category>
+    <graphicData>
+      <texPath>UI/PanelWalls/Wall_Smooth</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <drawOffsetNorth>(0,0,0.5)</drawOffsetNorth>
+      <drawOffsetEast>(0.5,0,0)</drawOffsetEast>
+      <drawOffsetSouth>(0,0,-0.5)</drawOffsetSouth>
+      <drawOffsetWest>(-0.5,0,0)</drawOffsetWest>
+      <damageData><enabled>false</enabled></damageData>
+    </graphicData>
+    <uiIconPath>UI/PanelWalls/Wall_Smooth</uiIconPath>
+    <uiIconPathsStuff>
+      <li><appearance>Smooth</appearance><iconPath>UI/PanelWalls/Wall_Smooth</iconPath></li>
+      <li><appearance>Planks</appearance><iconPath>UI/PanelWalls/Wall_Planks</iconPath></li>
+      <li><appearance>Bricks</appearance><iconPath>UI/PanelWalls/Wall_Bricks</iconPath></li>
+    </uiIconPathsStuff>
+    <drawerType>RealtimeOnly</drawerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <size>(1,1)</size>
+    <passability>Standable</passability>
+    <pathCost>0</pathCost>
+    <fillPercent>0</fillPercent>
+    <coversFloor>false</coversFloor>
+    <holdsRoof>false</holdsRoof>
+    <blockLight>false</blockLight>
+    <blockWind>false</blockWind>
+    <castEdgeShadows>false</castEdgeShadows>
+    <rotatable>true</rotatable>
+    <selectable>true</selectable>
+    <clearBuildingArea>false</clearBuildingArea>
+    <canOverlapZones>true</canOverlapZones>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <designationCategory>Structure</designationCategory>
+    <uiOrder>2001</uiOrder>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories><li>Metallic</li><li>Woody</li><li>Stony</li></stuffCategories>
+    <statBases>
+      <MaxHitPoints>75</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>1</Flammability>
+      <Mass>2</Mass>
+    </statBases>
+    <building>
+      <isEdifice>false</isEdifice>
+      <canBuildNonEdificesUnder>true</canBuildNonEdificesUnder>
+      <isInert>true</isInert>
+      <paintable>true</paintable>
+      <supportsWallAttachments>true</supportsWallAttachments>
+      <ai_chillDestination>false</ai_chillDestination>
+      <blueprintGraphicData>
+        <texPath>UI/PanelWalls/Wall_Smooth</texPath>
+        <graphicClass>WaferThinWalls.Graphic_PanelBlueprint</graphicClass>
+        <drawSize>(1,1)</drawSize>
+        <drawOffsetNorth>(0,0,0.5)</drawOffsetNorth>
+        <drawOffsetEast>(0.5,0,0)</drawOffsetEast>
+        <drawOffsetSouth>(0,0,-0.5)</drawOffsetSouth>
+        <drawOffsetWest>(-0.5,0,0)</drawOffsetWest>
+      </blueprintGraphicData>
+    </building>
+    <comps><li Class="CompProperties_Forbiddable" /></comps>
+    <modExtensions>
+      <li Class="WaferThinWalls.PanelProperties">
+        <thickness>0.25</thickness>
+        <heatLeakMultiplier>5</heatLeakMultiplier>
+        <openDoorHeatLeakMultiplier>100</openDoorHeatLeakMultiplier>
+        <doorOpenTicks>30</doorOpenTicks>
+        <doorCloseDelay>90</doorCloseDelay>
+        <attachmentOutset>0.025</attachmentOutset>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="WTW_PanelBase">
+    <defName>WTW_Panel</defName>
+    <label>panel wall</label>
+    <drawStyleCategory>WTW_PanelWalls</drawStyleCategory>
+    <description>A full-height opaque indoor panel wall, one quarter of a tile thick, built on a grid line. Divides rooms without taking away usable floor tiles. Supports wall-mounted lamps and radiators, but cannot hold up a roof. Provides privacy, with poorer sound deadening and five times the heat leakage of a regular wall. Furniture may stand alongside it but cannot span across it.</description>
+    <tickerType>Never</tickerType>
+  </ThingDef>
+
+  <ThingDef Name="WTW_PanelDoorBase" ParentName="WTW_PanelBase" Abstract="True">
+    <thingClass>WaferThinWalls.Building_PanelDoor</thingClass>
+    <tickerType>Normal</tickerType>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>25</basePowerConsumption>
+      </li>
+    </comps>
+    <uiOrder>2002</uiOrder>
+    <uiIconPath>UI/PanelWalls/AutodoorRight_Smooth</uiIconPath>
+    <uiIconPathsStuff Inherit="False" />
+    <description>A thin, single-leaf panel autodoor on a grid line. Uses 25 W, half the power of a regular autodoor. When powered, opens in advance for approaching pawns and allows remote hold-open. Without power, a passing pawn must open it by hand at one quarter of the powered speed. Keeps bedrooms separate without occupying a floor tile. Like the panel walls, it is fragile, cannot support a roof, and leaks heat five times faster than a regular wall when closed.</description>
+  </ThingDef>
+
+  <ThingDef ParentName="WTW_PanelDoorBase">
+    <defName>WTW_PanelDoorLeft</defName>
+    <label>panel autodoor (slides left)</label>
+    <uiIconPath>UI/PanelWalls/AutodoorLeft_Smooth</uiIconPath>
+    <uiIconPathsStuff Inherit="False">
+      <li><appearance>Smooth</appearance><iconPath>UI/PanelWalls/AutodoorLeft_Smooth</iconPath></li>
+      <li><appearance>Planks</appearance><iconPath>UI/PanelWalls/AutodoorLeft_Planks</iconPath></li>
+      <li><appearance>Bricks</appearance><iconPath>UI/PanelWalls/AutodoorLeft_Bricks</iconPath></li>
+    </uiIconPathsStuff>
+    <modExtensions Inherit="False">
+      <li Class="WaferThinWalls.PanelProperties">
+        <thickness>0.25</thickness>
+        <heatLeakMultiplier>5</heatLeakMultiplier>
+        <openDoorHeatLeakMultiplier>100</openDoorHeatLeakMultiplier>
+        <slidingDoor>true</slidingDoor>
+        <slideLeft>true</slideLeft>
+        <automaticOpening>true</automaticOpening>
+        <doorOpenTicks>12</doorOpenTicks>
+        <doorCloseDelay>90</doorCloseDelay>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="WTW_PanelDoorBase">
+    <defName>WTW_PanelDoorRight</defName>
+    <label>panel autodoor (slides right)</label>
+    <uiIconPath>UI/PanelWalls/AutodoorRight_Smooth</uiIconPath>
+    <uiIconPathsStuff Inherit="False">
+      <li><appearance>Smooth</appearance><iconPath>UI/PanelWalls/AutodoorRight_Smooth</iconPath></li>
+      <li><appearance>Planks</appearance><iconPath>UI/PanelWalls/AutodoorRight_Planks</iconPath></li>
+      <li><appearance>Bricks</appearance><iconPath>UI/PanelWalls/AutodoorRight_Bricks</iconPath></li>
+    </uiIconPathsStuff>
+    <uiOrder>2003</uiOrder>
+    <modExtensions Inherit="False">
+      <li Class="WaferThinWalls.PanelProperties">
+        <thickness>0.25</thickness>
+        <heatLeakMultiplier>5</heatLeakMultiplier>
+        <openDoorHeatLeakMultiplier>100</openDoorHeatLeakMultiplier>
+        <slidingDoor>true</slidingDoor>
+        <slideLeft>false</slideLeft>
+        <automaticOpening>true</automaticOpening>
+        <doorOpenTicks>12</doorOpenTicks>
+        <doorCloseDelay>90</doorCloseDelay>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef Name="WTW_ManualPanelDoorBase" ParentName="WTW_PanelDoorBase" Abstract="True">
+    <uiOrder>2004</uiOrder>
+    <description>A simple, single-leaf panel door on a grid line. A passing pawn must stop to open it. A colonist must operate the latch to change hold-open; clicking the command queues a normal flick task. Its plain leaf and small latch are simpler than a panel autodoor. Divides bedrooms without taking a floor tile, with no roof support and the same heat leakage as a panel wall.</description>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="WaferThinWalls.CompProperties_PanelHoldOpen" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="WTW_ManualPanelDoorBase">
+    <defName>WTW_ManualPanelDoorLeft</defName>
+    <label>panel door (slides left)</label>
+    <uiIconPath>UI/PanelWalls/DoorLeft_Smooth</uiIconPath>
+    <uiIconPathsStuff Inherit="False">
+      <li><appearance>Smooth</appearance><iconPath>UI/PanelWalls/DoorLeft_Smooth</iconPath></li>
+      <li><appearance>Planks</appearance><iconPath>UI/PanelWalls/DoorLeft_Planks</iconPath></li>
+      <li><appearance>Bricks</appearance><iconPath>UI/PanelWalls/DoorLeft_Bricks</iconPath></li>
+    </uiIconPathsStuff>
+    <modExtensions Inherit="False">
+      <li Class="WaferThinWalls.PanelProperties">
+        <thickness>0.25</thickness>
+        <heatLeakMultiplier>5</heatLeakMultiplier>
+        <openDoorHeatLeakMultiplier>100</openDoorHeatLeakMultiplier>
+        <slidingDoor>true</slidingDoor>
+        <slideLeft>true</slideLeft>
+        <automaticOpening>false</automaticOpening>
+        <doorOpenTicks>45</doorOpenTicks>
+        <doorCloseDelay>90</doorCloseDelay>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="WTW_ManualPanelDoorBase">
+    <defName>WTW_ManualPanelDoorRight</defName>
+    <label>panel door (slides right)</label>
+    <uiOrder>2005</uiOrder>
+    <uiIconPath>UI/PanelWalls/DoorRight_Smooth</uiIconPath>
+    <uiIconPathsStuff Inherit="False">
+      <li><appearance>Smooth</appearance><iconPath>UI/PanelWalls/DoorRight_Smooth</iconPath></li>
+      <li><appearance>Planks</appearance><iconPath>UI/PanelWalls/DoorRight_Planks</iconPath></li>
+      <li><appearance>Bricks</appearance><iconPath>UI/PanelWalls/DoorRight_Bricks</iconPath></li>
+    </uiIconPathsStuff>
+    <modExtensions Inherit="False">
+      <li Class="WaferThinWalls.PanelProperties">
+        <thickness>0.25</thickness>
+        <heatLeakMultiplier>5</heatLeakMultiplier>
+        <openDoorHeatLeakMultiplier>100</openDoorHeatLeakMultiplier>
+        <slidingDoor>true</slidingDoor>
+        <slideLeft>false</slideLeft>
+        <automaticOpening>false</automaticOpening>
+        <doorOpenTicks>45</doorOpenTicks>
+        <doorCloseDelay>90</doorCloseDelay>
+      </li>
+    </modExtensions>
+  </ThingDef>
+</Defs>

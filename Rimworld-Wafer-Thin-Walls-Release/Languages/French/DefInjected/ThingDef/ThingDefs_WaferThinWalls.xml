@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WTW_Panel.label>cloison en panneau</WTW_Panel.label>
+  <WTW_Panel.description>Une cloison intérieure opaque pleine hauteur d'un quart de case d'épaisseur, posée sur une ligne de grille. Sépare les pièces sans condamner aucune case de sol. Supporte les appliques murales et radiateurs, mais ne soutient pas le toit. Offre de l'intimité avec une isolation phonique moindre et une déperdition thermique cinq fois supérieure à celle d'un mur normal. Les meubles peuvent être placés contre elle mais pas la traverser.</WTW_Panel.description>
+
+  <WTW_PanelDoorLeft.label>porte automatique en panneau (coulisse à gauche)</WTW_PanelDoorLeft.label>
+  <WTW_PanelDoorLeft.description>Une fine porte automatique coulissante à un vantail sur une ligne de grille. Consomme 25 W, moitié moins qu'une porte automatique standard. Alimentée, elle s'ouvre à l'avance à l'approche des colons et autorise le maintien ouvert à distance. Sans courant, un colon doit l'ouvrir à la main au quart de sa vitesse alimentée. Sépare les chambres sans occuper de case de sol. Comme les cloisons en panneau, elle est fragile, ne soutient pas le toit et laisse échapper la chaleur cinq fois plus vite qu'un mur normal lorsqu'elle est fermée.</WTW_PanelDoorLeft.description>
+
+  <WTW_PanelDoorRight.label>porte automatique en panneau (coulisse à droite)</WTW_PanelDoorRight.label>
+  <WTW_PanelDoorRight.description>Une fine porte automatique coulissante à un vantail sur une ligne de grille. Consomme 25 W, moitié moins qu'une porte automatique standard. Alimentée, elle s'ouvre à l'avance à l'approche des colons et autorise le maintien ouvert à distance. Sans courant, un colon doit l'ouvrir à la main au quart de sa vitesse alimentée. Sépare les chambres sans occuper de case de sol. Comme les cloisons en panneau, elle est fragile, ne soutient pas le toit et laisse échapper la chaleur cinq fois plus vite qu'un mur normal lorsqu'elle est fermée.</WTW_PanelDoorRight.description>
+
+  <WTW_ManualPanelDoorLeft.label>porte en panneau (coulisse à gauche)</WTW_ManualPanelDoorLeft.label>
+  <WTW_ManualPanelDoorLeft.description>Une simple porte coulissante à un vantail sur une ligne de grille. Un colon doit s'arrêter pour l'ouvrir. Pour changer le maintien ouvert, un colon doit actionner le loquet via une tâche d'actionnement normale. Son vantail uni et son petit loquet sont plus simples qu'une porte automatique en panneau. Sépare les chambres sans occuper de case de sol, sans soutenir le toit et avec la même déperdition thermique qu'une cloison en panneau.</WTW_ManualPanelDoorLeft.description>
+
+  <WTW_ManualPanelDoorRight.label>porte en panneau (coulisse à droite)</WTW_ManualPanelDoorRight.label>
+  <WTW_ManualPanelDoorRight.description>Une simple porte coulissante à un vantail sur une ligne de grille. Un colon doit s'arrêter pour l'ouvrir. Pour changer le maintien ouvert, un colon doit actionner le loquet via une tâche d'actionnement normale. Son vantail uni et son petit loquet sont plus simples qu'une porte automatique en panneau. Sépare les chambres sans occuper de case de sol, sans soutenir le toit et avec la même déperdition thermique qu'une cloison en panneau.</WTW_ManualPanelDoorRight.description>
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WTW_Panel.label>pannello divisorio</WTW_Panel.label>
+  <WTW_Panel.description>Un pannello murale interno opaco a tutta altezza, spesso un quarto di casella, costruito sulla linea della griglia. Divide le stanze senza occupare caselle di pavimento calpestabili. Supporta lampade da parete e radiatori, ma non può sostenere un tetto. Garantisce privacy, con minore isolamento acustico e cinque volte la dispersione termica di un muro normale. I mobili possono stare accanto ad esso ma non attraversarlo.</WTW_Panel.description>
+
+  <WTW_PanelDoorLeft.label>porta automatica a pannello (scorre a sinistra)</WTW_PanelDoorLeft.label>
+  <WTW_PanelDoorLeft.description>Una sottile porta automatica scorrevole a un'anta sulla linea della griglia. Consuma 25 W, metà di una porta automatica normale. Quando è alimentata, si apre in anticipo per i coloni in avvicinamento e consente il blocco aperto a distanza. Senza corrente, un colono di passaggio deve aprirla a mano a un quarto della velocità alimentata. Mantiene separate le camere senza occupare pavimento. Come i pannelli divisori, è fragile, non sostiene il tetto e disperde calore cinque volte più rapidamente di un muro normale quando è chiusa.</WTW_PanelDoorLeft.description>
+
+  <WTW_PanelDoorRight.label>porta automatica a pannello (scorre a destra)</WTW_PanelDoorRight.label>
+  <WTW_PanelDoorRight.description>Una sottile porta automatica scorrevole a un'anta sulla linea della griglia. Consuma 25 W, metà di una porta automatica normale. Quando è alimentata, si apre in anticipo per i coloni in avvicinamento e consente il blocco aperto a distanza. Senza corrente, un colono di passaggio deve aprirla a mano a un quarto della velocità alimentata. Mantiene separate le camere senza occupare pavimento. Come i pannelli divisori, è fragile, non sostiene il tetto e disperde calore cinque volte più rapidamente di un muro normale quando è chiusa.</WTW_PanelDoorRight.description>
+
+  <WTW_ManualPanelDoorLeft.label>porta a pannello (scorre a sinistra)</WTW_ManualPanelDoorLeft.label>
+  <WTW_ManualPanelDoorLeft.description>Una semplice porta scorrevole a un'anta sulla linea della griglia. I coloni devono fermarsi per aprirla. Per cambiare l'opzione di porta aperta, un colono deve azionare il fermo tramite un normale compito di commutazione. L'anta liscia e il piccolo fermo sono più semplici di una porta automatica a pannello. Separa le camere senza occupare una casella, senza sostenere il tetto e con la stessa dispersione termica di un pannello divisorio.</WTW_ManualPanelDoorLeft.description>
+
+  <WTW_ManualPanelDoorRight.label>porta a pannello (scorre a destra)</WTW_ManualPanelDoorRight.label>
+  <WTW_ManualPanelDoorRight.description>Una semplice porta scorrevole a un'anta sulla linea della griglia. I coloni devono fermarsi per aprirla. Per cambiare l'opzione di porta aperta, un colono deve azionare il fermo tramite un normale compito di commutazione. L'anta liscia e il piccolo fermo sono più semplici di una porta automatica a pannello. Separa le camere senza occupare una casella, senza sostenere il tetto e con la stessa dispersione termica di un pannello divisorio.</WTW_ManualPanelDoorRight.description>
+</LanguageData>

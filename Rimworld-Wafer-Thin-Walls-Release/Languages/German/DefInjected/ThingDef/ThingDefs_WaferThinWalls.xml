@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WTW_Panel.label>Paneelwand</WTW_Panel.label>
+  <WTW_Panel.description>Eine raumhohe, blickdichte Innen-Paneelwand von einem Viertel Feld Dicke, gebaut auf der Rasterlinie. Teilt Räume ab, ohne nutzbare Bodenfelder zu verbrauchen. Unterstützt Wandlampen und Heizkörper, trägt aber kein Dach. Bietet Privatsphäre bei geringerer Schalldämmung und fünffachem Wärmeverlust gegenüber einer normalen Wand. Möbel können daneben stehen, sie aber nicht überspannen.</WTW_Panel.description>
+
+  <WTW_PanelDoorLeft.label>Paneel-Autotür (schiebt nach links)</WTW_PanelDoorLeft.label>
+  <WTW_PanelDoorLeft.description>Eine dünne, einflügelige Paneel-Schiebeautotür auf einer Rasterlinie. Verbraucht 25 W, halb so viel wie eine normale Autotür. Mit Strom öffnet sie sich im Voraus für herannahende Kolonisten und lässt sich aus der Ferne offen halten. Ohne Strom muss ein Kolonist sie von Hand mit einem Viertel der Geschwindigkeit öffnen. Trennt Schlafzimmer, ohne ein Bodenfeld zu belegen. Wie Paneelwände ist sie zerbrechlich, trägt kein Dach und verliert im geschlossenen Zustand fünfmal so schnell Wärme wie eine normale Wand.</WTW_PanelDoorLeft.description>
+
+  <WTW_PanelDoorRight.label>Paneel-Autotür (schiebt nach rechts)</WTW_PanelDoorRight.label>
+  <WTW_PanelDoorRight.description>Eine dünne, einflügelige Paneel-Schiebeautotür auf einer Rasterlinie. Verbraucht 25 W, halb so viel wie eine normale Autotür. Mit Strom öffnet sie sich im Voraus für herannahende Kolonisten und lässt sich aus der Ferne offen halten. Ohne Strom muss ein Kolonist sie von Hand mit einem Viertel der Geschwindigkeit öffnen. Trennt Schlafzimmer, ohne ein Bodenfeld zu belegen. Wie Paneelwände ist sie zerbrechlich, trägt kein Dach und verliert im geschlossenen Zustand fünfmal so schnell Wärme wie eine normale Wand.</WTW_PanelDoorRight.description>
+
+  <WTW_ManualPanelDoorLeft.label>Paneeltür (schiebt nach links)</WTW_ManualPanelDoorLeft.label>
+  <WTW_ManualPanelDoorLeft.description>Eine schlichte, einflügelige Schiebe-Paneeltür auf einer Rasterlinie. Kolonisten müssen anhalten, um sie zu öffnen. Zum Umschalten der Offenhaltefunktion muss ein Kolonist den Riegel über eine normale Umschaltaufgabe betätigen. Ihr glattes Türblatt und der kleine Riegel sind schlichter als bei einer Paneel-Autotür. Trennt Schlafzimmer, ohne ein Bodenfeld zu belegen, trägt kein Dach und hat denselben Wärmeverlust wie eine Paneelwand.</WTW_ManualPanelDoorLeft.description>
+
+  <WTW_ManualPanelDoorRight.label>Paneeltür (schiebt nach rechts)</WTW_ManualPanelDoorRight.label>
+  <WTW_ManualPanelDoorRight.description>Eine schlichte, einflügelige Schiebe-Paneeltür auf einer Rasterlinie. Kolonisten müssen anhalten, um sie zu öffnen. Zum Umschalten der Offenhaltefunktion muss ein Kolonist den Riegel über eine normale Umschaltaufgabe betätigen. Ihr glattes Türblatt und der kleine Riegel sind schlichter als bei einer Paneel-Autotür. Trennt Schlafzimmer, ohne ein Bodenfeld zu belegen, trägt kein Dach und hat denselben Wärmeverlust wie eine Paneelwand.</WTW_ManualPanelDoorRight.description>
+</LanguageData>

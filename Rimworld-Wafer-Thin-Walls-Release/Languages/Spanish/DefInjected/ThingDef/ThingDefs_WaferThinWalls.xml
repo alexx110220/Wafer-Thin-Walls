@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WTW_Panel.label>panel de pared</WTW_Panel.label>
+  <WTW_Panel.description>Un panel de pared interior opaco de altura completa y un cuarto de casilla de grosor, construido sobre la línea de la cuadrícula. Divide habitaciones sin ocupar casillas de suelo útiles. Admite lámparas de pared y radiadores, pero no sostiene techos. Ofrece privacidad con menor aislamiento acústico y cinco veces más pérdida de calor que un muro normal. Se pueden colocar muebles junto a él, pero no atravesarlo.</WTW_Panel.description>
+
+  <WTW_PanelDoorLeft.label>puerta automática de panel (desliza a la izquierda)</WTW_PanelDoorLeft.label>
+  <WTW_PanelDoorLeft.description>Una puerta automática corredera de una hoja sobre la línea de la cuadrícula. Consume 25 W, la mitad que una puerta automática normal. Con energía, se abre por adelantado al acercarse un colono y permite mantenerla abierta a distancia. Sin energía, debe abrirse a mano a un cuarto de la velocidad normal. Mantiene los dormitorios separados sin ocupar suelo útil. Al igual que los paneles de pared, es frágil, no sostiene techos y pierde calor cinco veces más rápido que un muro normal cuando está cerrada.</WTW_PanelDoorLeft.description>
+
+  <WTW_PanelDoorRight.label>puerta automática de panel (desliza a la derecha)</WTW_PanelDoorRight.label>
+  <WTW_PanelDoorRight.description>Una puerta automática corredera de una hoja sobre la línea de la cuadrícula. Consume 25 W, la mitad que una puerta automática normal. Con energía, se abre por adelantado al acercarse un colono y permite mantenerla abierta a distancia. Sin energía, debe abrirse a mano a un cuarto de la velocidad normal. Mantiene los dormitorios separados sin ocupar suelo útil. Al igual que los paneles de pared, es frágil, no sostiene techos y pierde calor cinco veces más rápido que un muro normal cuando está cerrada.</WTW_PanelDoorRight.description>
+
+  <WTW_ManualPanelDoorLeft.label>puerta de panel (desliza a la izquierda)</WTW_ManualPanelDoorLeft.label>
+  <WTW_ManualPanelDoorLeft.description>Una puerta corredera sencilla de una hoja sobre la línea de la cuadrícula. Los colonos deben detenerse para abrirla. Para cambiar el estado de mantener abierta, un colono debe accionar el pestillo mediante una tarea normal. Su hoja lisa y pestillo pequeño son más simples que los de una puerta automática de panel. Divide dormitorios sin ocupar casillas de suelo, sin sostener techos y con la misma pérdida de calor que un panel de pared.</WTW_ManualPanelDoorLeft.description>
+
+  <WTW_ManualPanelDoorRight.label>puerta de panel (desliza a la derecha)</WTW_ManualPanelDoorRight.label>
+  <WTW_ManualPanelDoorRight.description>Una puerta corredera sencilla de una hoja sobre la línea de la cuadrícula. Los colonos deben detenerse para abrirla. Para cambiar el estado de mantener abierta, un colono debe accionar el pestillo mediante una tarea normal. Su hoja lisa y pestillo pequeño son más simples que los de una puerta automática de panel. Divide dormitorios sin ocupar casillas de suelo, sin sostener techos y con la misma pérdida de calor que un panel de pared.</WTW_ManualPanelDoorRight.description>
+</LanguageData>

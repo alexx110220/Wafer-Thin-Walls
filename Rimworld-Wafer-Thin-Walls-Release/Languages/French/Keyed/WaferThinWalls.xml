@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WTW.PanelInfo>Épaisseur : {0}\nDéperdition thermique : {1}× mur normal\nNe supporte pas les toits</WTW.PanelInfo>
+  <WTW.EdgeOccupied>Une cloison en panneau ou une porte occupe déjà cette arête de grille.</WTW.EdgeOccupied>
+  <WTW.CannotReplaceUnowned>Vous ne pouvez remplacer que vos propres cloisons et portes en panneau.</WTW.CannotReplaceUnowned>
+  <WTW.SamePanelExists>Une cloison ou porte en panneau identique (même matériau et même sens de coulissement) occupe déjà cette arête.</WTW.SamePanelExists>
+  <WTW.CrossesBuilding>Cette arête traverse un bâtiment ou un mur plein.</WTW.CrossesBuilding>
+  <WTW.CrossesPanel>Ce bâtiment chevaucherait une cloison en panneau ou son passage de porte.</WTW.CrossesPanel>
+  <WTW.BadTerrain>Le sol ne peut pas supporter cette cloison en panneau.</WTW.BadTerrain>
+  <WTW.ManualHoldOpenDesc>Ordonne à un colon d'actionner le loquet de maintien ouvert. La porte change d'état lorsque la tâche d'actionnement est terminée.</WTW.ManualHoldOpenDesc>
+</LanguageData>

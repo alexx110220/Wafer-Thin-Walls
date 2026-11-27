@@ -1,0 +1,27 @@
+# Wafer Thin Walls
+
+Version **0.3.14** for **RimWorld 1.6 and 1.7**. Requires **Harmony**. Supports **Odyssey** (gravship panel family) and optional **Locks** (`avius.locks`) compatibility.
+
+Full-height indoor panel walls and sliding panel doors sit on grid lines rather than replacing floor tiles. A `2×2` enclosure keeps all four usable floor cells with native room separation, bedroom ownership, room statistics, and cramped-room penalties.
+
+## Features
+- Standard panel walls, manual sliding doors and 25 W panel autodoors(any Woody, Metallic, or Stony), 75 base HP, 5x regular wall heat leakage, no roof support.
+
+- Odyssey DLC support: Gravship panel walls, doors, and autodoors unlocked with Basic Gravtech (1/5 tile thick, metal-only, 105 base HP, mass 1, 2x regular wall heat leakage, hull-inspired cladding).
+
+- Native room separation, bedroom ownership, sight/light/projectile blocking, movement sound privacy, and fixture support (wall lamps, radiators, etc.) on either face.
+- pawn bedrooms slight privacy debuff
+- Straight-line dragging, same-edge replacement, optional solid-wall face lining, flush floor-overlay compatibility, and mounting collars at full walls.
+- Mod settings for clean-look / classic-rimworld visual finishes
+-'Locks' mod compatibility
+
+
+
+## How to Use:
+- download everything and unzip into /mods/ folder of rimworld so that 'Rimworld-Wafer-Thin-Walls-Release' is in mods
+- ensure Harmony also installed and in same folder
+
+working on workshop upload (new steam account hitch)
+
+
+
