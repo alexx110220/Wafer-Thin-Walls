@@ -14,7 +14,7 @@ Full-height indoor panel walls and sliding panel doors sit on grid lines rather 
 - Straight-line dragging, same-edge replacement, optional solid-wall face lining, flush floor-overlay compatibility, and mounting collars at full walls.
 - Mod settings for clean-look / classic-rimworld visual finishes
 -'Locks' mod compatibility
-
+- Lang Compat ENG,FR,IT,DE,FR,CN,RU
 
 
 ## How to Use:
