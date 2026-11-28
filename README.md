@@ -24,5 +24,9 @@ Full-height indoor panel walls and sliding panel doors sit on grid lines rather 
 working on workshop upload (new steam account hitch)
 
 
+<img width="1742" height="580" alt="image" src="https://github.com/user-attachments/assets/f5eca415-ddd5-4088-af66-0521daef3ee7" />
+<img width="517" height="357" alt="image" src="https://github.com/user-attachments/assets/6c84bcb8-97a5-4703-9730-a252ea2d002f" />
 
 <img width="3276" height="1884" alt="image" src="https://github.com/user-attachments/assets/5b7118c4-08fb-439e-8e76-6e9736975647" />
+<img width="882" height="878" alt="image" src="https://github.com/user-attachments/assets/75d0d438-bd2c-4099-a1bf-dc17c2d4798c" />
+<img width="741" height="707" alt="image" src="https://github.com/user-attachments/assets/f9baf438-ba96-40fc-a2b5-d530297ccb09" />
