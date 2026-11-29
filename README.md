@@ -1,6 +1,6 @@
 # Wafer Thin Walls
 
-Version **0.3.14** for **RimWorld 1.6 and 1.7**. Requires **Harmony**. Supports **Odyssey** (gravship panel family) and optional **Locks** (`avius.locks`) compatibility.
+Version **0.3.16** for **RimWorld 1.6 and 1.7**. Requires **Harmony**. Supports **Odyssey** (gravship panel family) and optional **Locks** (`avius.locks`) compatibility. (updt 29/Nov/26)
 
 Full-height indoor panel walls and sliding panel doors sit on grid lines rather than replacing floor tiles. A `2×2` enclosure keeps all four usable floor cells with native room separation, bedroom ownership, room statistics, and cramped-room penalties.
 
