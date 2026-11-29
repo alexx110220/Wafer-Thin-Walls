@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DrawStyleCategoryDef>
+    <defName>WTW_PanelWalls</defName>
+    <styles><li>Line</li></styles>
+  </DrawStyleCategoryDef>
+</Defs>

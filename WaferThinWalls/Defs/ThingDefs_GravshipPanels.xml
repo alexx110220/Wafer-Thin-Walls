@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="WTW_GravshipPanelBase" ParentName="WTW_PanelBase" Abstract="True" MayRequire="Ludeon.RimWorld.Odyssey">
+    <designationCategory>Odyssey</designationCategory>
+    <graphicData><texPath>UI/PanelWalls/GravshipWall_Smooth</texPath></graphicData>
+    <uiIconPath>UI/PanelWalls/GravshipWall_Smooth</uiIconPath>
+    <uiIconPathsStuff Inherit="False" />
+    <uiOrder>2010</uiOrder>
+    <stuffCategories Inherit="False"><li>Metallic</li></stuffCategories>
+    <researchPrerequisites><li>BasicGravtech</li></researchPrerequisites>
+    <statBases>
+      <MaxHitPoints>105</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Mass>1</Mass>
+    </statBases>
+    <building>
+      <blueprintGraphicData><texPath>UI/PanelWalls/GravshipWall_Smooth</texPath></blueprintGraphicData>
+    </building>
+    <modExtensions Inherit="False">
+      <li Class="WaferThinWalls.PanelProperties">
+        <thickness>0.20</thickness>
+        <coverHeight>2</coverHeight><heatLeakMultiplier>2</heatLeakMultiplier>
+        <openDoorHeatLeakMultiplier>100</openDoorHeatLeakMultiplier>
+        <gravshipStyle>true</gravshipStyle>
+        <attachmentOutset>0.025</attachmentOutset>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="WTW_GravshipPanelBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>WTW_GravshipPanel</defName>
+    <label>Gravship panel wall</label>
+    <drawStyleCategory>WTW_PanelWalls</drawStyleCategory>
+    <description>A lighter, reinforced indoor panel wall with improved insulation for gravship cabins. Its clean, sealed cladding is inspired by gravship hull plating. One fifth of a tile thick and mounted on a grid line, it keeps every floor cell usable while dividing rooms and supporting wall fixtures. Leaks heat twice as fast as a regular wall, compared with five times for an ordinary panel. Intended for cabin subdivisions inside an airtight hull; it does not support a roof.</description>
+    <tickerType>Never</tickerType>
+  </ThingDef>
+
+  <ThingDef Name="WTW_GravshipDoorBase" ParentName="WTW_GravshipPanelBase" Abstract="True" MayRequire="Ludeon.RimWorld.Odyssey">
+    <thingClass>WaferThinWalls.Building_PanelDoor</thingClass>
+    <tickerType>Normal</tickerType>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>25</basePowerConsumption>
+      </li>
+    </comps>
+    <uiOrder>2011</uiOrder>
+    <description>A lighter, reinforced sliding panel autodoor with improved insulation for gravship cabins. Its pale cladding, reinforced jambs and flush control grip match Gravship panel walls. Uses 25 W, half the power of a regular autodoor. One fifth of a tile thick, it opens automatically for approaching pawns and allows remote hold-open when powered. Without power, a passing pawn must open it by hand at one quarter of the powered speed. Closed heat leakage is twice that of a regular wall. Intended for indoor subdivisions within an airtight gravship hull, with no roof support.</description>
+  </ThingDef>
+
+  <ThingDef ParentName="WTW_GravshipDoorBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>WTW_GravshipAutodoorLeft</defName>
+    <label>Gravship panel autodoor (slides left)</label>
+    <uiIconPath>UI/PanelWalls/GravshipAutodoorLeft_Smooth</uiIconPath>
+    <modExtensions Inherit="False">
+      <li Class="WaferThinWalls.PanelProperties">
+        <thickness>0.20</thickness><coverHeight>2</coverHeight><heatLeakMultiplier>2</heatLeakMultiplier>
+        <openDoorHeatLeakMultiplier>100</openDoorHeatLeakMultiplier>
+        <gravshipStyle>true</gravshipStyle><slidingDoor>true</slidingDoor><slideLeft>true</slideLeft>
+        <automaticOpening>true</automaticOpening><doorOpenTicks>12</doorOpenTicks><doorCloseDelay>90</doorCloseDelay>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="WTW_GravshipDoorBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>WTW_GravshipAutodoorRight</defName>
+    <label>Gravship panel autodoor (slides right)</label>
+    <uiOrder>2012</uiOrder>
+    <uiIconPath>UI/PanelWalls/GravshipAutodoorRight_Smooth</uiIconPath>
+    <modExtensions Inherit="False">
+      <li Class="WaferThinWalls.PanelProperties">
+        <thickness>0.20</thickness><coverHeight>2</coverHeight><heatLeakMultiplier>2</heatLeakMultiplier>
+        <openDoorHeatLeakMultiplier>100</openDoorHeatLeakMultiplier>
+        <gravshipStyle>true</gravshipStyle><slidingDoor>true</slidingDoor><slideLeft>false</slideLeft>
+        <automaticOpening>true</automaticOpening><doorOpenTicks>12</doorOpenTicks><doorCloseDelay>90</doorCloseDelay>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef Name="WTW_GravshipManualDoorBase" ParentName="WTW_GravshipDoorBase" Abstract="True" MayRequire="Ludeon.RimWorld.Odyssey">
+    <uiOrder>2013</uiOrder>
+    <description>A lighter, reinforced sliding panel door with improved insulation for gravship cabins. Its simple pale leaf and recessed latch match Gravship panel walls. One fifth of a tile thick, it opens when a pawn reaches it. Changing hold-open requires a colonist to operate the latch through a normal flick task. Closed heat leakage is twice that of a regular wall. Intended for indoor subdivisions within an airtight gravship hull, with no roof support.</description>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="WaferThinWalls.CompProperties_PanelHoldOpen" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="WTW_GravshipManualDoorBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>WTW_GravshipDoorLeft</defName>
+    <label>Gravship panel door (slides left)</label>
+    <uiIconPath>UI/PanelWalls/GravshipDoorLeft_Smooth</uiIconPath>
+    <modExtensions Inherit="False">
+      <li Class="WaferThinWalls.PanelProperties">
+        <thickness>0.20</thickness><coverHeight>2</coverHeight><heatLeakMultiplier>2</heatLeakMultiplier>
+        <openDoorHeatLeakMultiplier>100</openDoorHeatLeakMultiplier>
+        <gravshipStyle>true</gravshipStyle><slidingDoor>true</slidingDoor><slideLeft>true</slideLeft>
+        <automaticOpening>false</automaticOpening><doorOpenTicks>45</doorOpenTicks><doorCloseDelay>90</doorCloseDelay>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="WTW_GravshipManualDoorBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>WTW_GravshipDoorRight</defName>
+    <label>Gravship panel door (slides right)</label>
+    <uiOrder>2014</uiOrder>
+    <uiIconPath>UI/PanelWalls/GravshipDoorRight_Smooth</uiIconPath>
+    <modExtensions Inherit="False">
+      <li Class="WaferThinWalls.PanelProperties">
+        <thickness>0.20</thickness><coverHeight>2</coverHeight><heatLeakMultiplier>2</heatLeakMultiplier>
+        <openDoorHeatLeakMultiplier>100</openDoorHeatLeakMultiplier>
+        <gravshipStyle>true</gravshipStyle><slidingDoor>true</slidingDoor><slideLeft>false</slideLeft>
+        <automaticOpening>false</automaticOpening><doorOpenTicks>45</doorOpenTicks><doorCloseDelay>90</doorCloseDelay>
+      </li>
+    </modExtensions>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WTW.PanelInfo>Dicke: {0}\nWärmeverlust: {1}× normale Wand\nTrägt keine Dächer</WTW.PanelInfo>
+  <WTW.EdgeOccupied>Auf dieser Feldkante befindet sich bereits eine Paneelwand oder -tür.</WTW.EdgeOccupied>
+  <WTW.CannotReplaceUnowned>Du kannst nur deine eigenen Paneelwände und -türen ersetzen.</WTW.CannotReplaceUnowned>
+  <WTW.SamePanelExists>Auf dieser Kante befindet sich bereits eine identische Paneelwand oder -tür mit demselben Material und derselben Schieberichtung.</WTW.SamePanelExists>
+  <WTW.CrossesBuilding>Diese Kante schneidet durch ein Gebäude oder eine massive Wand.</WTW.CrossesBuilding>
+  <WTW.CrossesPanel>Dieses Gebäude würde über eine Paneelwand oder -tür hinwegragen.</WTW.CrossesPanel>
+  <WTW.BadTerrain>Der Boden kann diese Paneelwand nicht tragen.</WTW.BadTerrain>
+  <WTW.ManualHoldOpenDesc>Beauftrage einen Kolonisten, den Feststellriegel zu betätigen. Die Tür wechselt den Zustand, sobald die Umschaltaufgabe abgeschlossen ist.</WTW.ManualHoldOpenDesc>
+</LanguageData>
+

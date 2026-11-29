@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods><li>Locks</li></mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <!-- Manual bases reset their inherited comps, so each needs its own lock. -->
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[@Name="WTW_PanelDoorBase" or @Name="WTW_ManualPanelDoorBase" or @Name="WTW_GravshipDoorBase" or @Name="WTW_GravshipManualDoorBase"]/comps</xpath>
+          <value><li Class="Locks.CompProperties_Lock" /></value>
+        </li>
+        <!-- Manual variants inherit inspector tabs from these two parents. -->
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[@Name="WTW_PanelDoorBase" or @Name="WTW_GravshipDoorBase"]</xpath>
+          <value><inspectorTabs><li>Locks.ITab_Lock</li></inspectorTabs></value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

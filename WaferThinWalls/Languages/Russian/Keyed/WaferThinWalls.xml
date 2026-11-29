@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WTW.PanelInfo>Толщина: {0}\nУтечка тепла: {1}× от обычной стены\nНе поддерживает крышу</WTW.PanelInfo>
+  <WTW.EdgeOccupied>На этой границе клеток уже находится панельная стена или дверь.</WTW.EdgeOccupied>
+  <WTW.CannotReplaceUnowned>Вы можете заменять только собственные панельные стены и двери.</WTW.CannotReplaceUnowned>
+  <WTW.SamePanelExists>На этой границе уже установлена точно такая же панель или дверь с тем же материалом и направлением сдвига.</WTW.SamePanelExists>
+  <WTW.CrossesBuilding>Эта граница проходит сквозь постройку или сплошную стену.</WTW.CrossesBuilding>
+  <WTW.CrossesPanel>Эта постройка пересекла бы панельную стену или панельную дверь.</WTW.CrossesPanel>
+  <WTW.BadTerrain>Пол не может выдержать эту панельную стену.</WTW.BadTerrain>
+  <WTW.ManualHoldOpenDesc>Поручить поселенцу переключить защёлку фиксации двери. Состояние двери изменится после выполнения задачи переключения.</WTW.ManualHoldOpenDesc>
+</LanguageData>
+

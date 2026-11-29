@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <StatDef>
+    <defName>WTW_CoverHeight</defName>
+    <label>cover height</label>
+    <description>Physical collision height of this full-height panel, in metres. With Combat Extended, bullets intersect its actual narrow grid-edge volume up to this height. An open panel door has no collision height. This does not change the usable floor cells.</description>
+    <category>BasicsNonPawn</category>
+    <workerClass>WaferThinWalls.StatWorker_PanelCoverHeight</workerClass>
+    <toStringStyle>FloatTwo</toStringStyle>
+    <formatString>{0} m</formatString>
+    <displayPriorityInCategory>2000</displayPriorityInCategory>
+  </StatDef>
+</Defs>

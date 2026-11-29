@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WTW.PanelInfo>Spessore: {0}\nDispersione termica: {1}× muro normale\nNon sostiene il tetto</WTW.PanelInfo>
+  <WTW.EdgeOccupied>Questo bordo della griglia è già occupato da un pannello o da una porta.</WTW.EdgeOccupied>
+  <WTW.CannotReplaceUnowned>Puoi sostituire solo i tuoi pannelli e le tue porte.</WTW.CannotReplaceUnowned>
+  <WTW.SamePanelExists>Un pannello o porta identico per materiale e direzione di scorrimento occupa già questo bordo.</WTW.SamePanelExists>
+  <WTW.CrossesBuilding>Questo bordo attraversa un edificio o un muro pieno.</WTW.CrossesBuilding>
+  <WTW.CrossesPanel>Questo edificio attraverserebbe un pannello divisorio o la sua porta.</WTW.CrossesPanel>
+  <WTW.BadTerrain>Il pavimento non può sostenere questo pannello.</WTW.BadTerrain>
+  <WTW.ManualHoldOpenDesc>Assegna a un colono il compito di azionare il fermo di apertura. La porta cambia stato al completamento dell'azione.</WTW.ManualHoldOpenDesc>
+</LanguageData>
+

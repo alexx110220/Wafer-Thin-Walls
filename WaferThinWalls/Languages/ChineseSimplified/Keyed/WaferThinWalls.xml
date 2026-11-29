@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WTW.PanelInfo>厚度：{0}\n热量流失：{1}× 普通墙壁\n无法支撑屋顶</WTW.PanelInfo>
+  <WTW.EdgeOccupied>此格边缘已有隔板墙或隔板门。</WTW.EdgeOccupied>
+  <WTW.CannotReplaceUnowned>你只能替换属于自己的隔板墙和隔板门。</WTW.CannotReplaceUnowned>
+  <WTW.SamePanelExists>此边缘已存在完全相同材质和滑动方向的隔板墙或隔板门。</WTW.SamePanelExists>
+  <WTW.CrossesBuilding>此边缘穿过了建筑或实心墙。</WTW.CrossesBuilding>
+  <WTW.CrossesPanel>此建筑将跨越隔板墙或隔板门。</WTW.CrossesPanel>
+  <WTW.BadTerrain>此处地面无法支撑该隔板墙。</WTW.BadTerrain>
+  <WTW.ManualHoldOpenDesc>指派殖民者操作常开锁扣。开关任务完成后门的状态才会改变。</WTW.ManualHoldOpenDesc>
+</LanguageData>
+
