@@ -18,7 +18,7 @@ Full-height indoor panel walls and sliding panel doors sit on grid lines rather 
 
 
 ## How to Use:
-- download everything and unzip into /mods/ folder of rimworld so that 'Rimworld-Wafer-Thin-Walls-Release' is in mods, stripping away any outside folders
+- download everything and unzip into /mods/ folder of rimworld so that 'Rimworld-Wafer-Thin-Walls' is in mods, stripping away any extra nested outside folders
 - ensure Harmony also installed and in mods folder
 
 working on workshop upload (new steam account hitch)
